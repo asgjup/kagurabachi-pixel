@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kagurabachi-pixel-v7';
+const CACHE_NAME = 'kagurabachi-pixel-v8';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
