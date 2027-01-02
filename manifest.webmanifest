@@ -1,7 +1,7 @@
 {
-  "name": "카구라바치 I : 소죠 편",
-  "short_name": "카구라바치 I",
-  "description": "카구라바치 2D 도트 횡스크롤 액션 대전 게임 — 스토리 모드(소죠 편) & 1P vs AI 대전",
+  "name": "카구라바치 : 요도쟁탈전",
+  "short_name": "요도쟁탈전",
+  "description": "카구라바치 2D 도트 횡스크롤 액션 대전 게임 — 스토리 모드(소죠 편 · 라쿠자이치 편 10챕터) & 1P vs AI 14인 대전",
   "start_url": "./",
   "display": "fullscreen",
   "orientation": "landscape",
